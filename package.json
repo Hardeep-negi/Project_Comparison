@@ -1,0 +1,16 @@
+{
+  "name": "product-price-comparison-platform",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "install:all": "npm.cmd install --workspaces",
+    "dev:client": "npm.cmd run dev --workspace client",
+    "dev:server": "npm.cmd run dev --workspace server",
+    "build": "npm.cmd run build --workspace client",
+    "seed": "npm.cmd run seed --workspace server"
+  }
+}
